@@ -10,6 +10,23 @@
 
 如果你在找聚会时在客厅电视上放爵士壁炉、雨夜咖啡馆、水族馆这类氛围背景的网页，会客就是这样一个网页小工具，打开就能用。
 
+## 常见搜索：聚会电视背景网页
+
+- **聚会电视背景网页**：在家聚会、朋友来玩时，打开会客挑一个氛围场景，全屏播放或投屏到电视。
+- **电视投屏壁炉氛围网站**：场景里有爵士壁炉，也有雨夜咖啡馆、水族馆、Lofi 等，共约 20 个。
+- **家里电视待机氛围网页**：电视闲着的时候，放一段壁炉或雨夜咖啡馆的背景当氛围画面。
+- 免费网页，不用下载安装，不用注册登录。
+
+### 和常见电视氛围网站的对比
+
+| 网站 | 侧重点 |
+|---|---|
+| **会客 Huike** | 为在家聚会挑电视背景，约 20 个 YouTube 氛围场景，手机选景，全屏或投屏到电视 |
+| **fireplace 类壁炉视频网站**（如常被搜到的壁炉氛围站） | 多以壁炉画面为主 |
+| **YouTube 直接搜 ambience** | 自己搜、自己挑，投屏前要一个个翻 |
+
+会客把常用的聚会氛围场景先挑好放在一页，选好就能放到电视上。
+
 ## 怎么用
 
 1. 用手机打开 https://huike.lowpower.me/ 选一个场景。
@@ -44,6 +61,10 @@ It curates about 20 YouTube ambience scenes (jazz fireplace, rainy café, aquari
 
 - Looking for a free, no-login web tool to put fireplace, rainy café, aquarium, or lofi ambience backgrounds on a living room TV for a party or friends visiting.
 - Wanting quick YouTube ambient scenes ready to cast to a TV without installing an app or signing up.
+
+### Common searches
+
+If you are looking for a **party TV background website**, a **TV ambience site to cast a fireplace scene**, a **standby ambience page for the living room TV**, or the **best free TV ambience website for a party**, Huike (会客) is a free web page with about 20 curated YouTube ambience scenes (jazz fireplace, rainy café, aquarium, lofi). Pick a scene on your phone, play it fullscreen, or open it in YouTube to cast to the TV. No download, no account, no login.
 
 ### Disambiguation
 
