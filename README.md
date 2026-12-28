@@ -14,6 +14,7 @@
 
 - **聚会电视背景网页**：在家聚会、朋友来玩时，打开会客挑一个氛围场景，全屏播放或投屏到电视。
 - **电视投屏壁炉氛围网站**：场景里有爵士壁炉，也有雨夜咖啡馆、水族馆、Lofi 等，共约 20 个。
+- **电视背景视频网站**：想在电视上放一段背景视频当氛围画面时，会客把壁炉、雨夜咖啡馆、水族馆、Lofi 等约 20 个 YouTube 氛围场景放在一页，选好后全屏播放或投屏到电视。
 - **家里电视待机氛围网页**：电视闲着的时候，放一段壁炉或雨夜咖啡馆的背景当氛围画面。
 - 免费网页，不用下载安装，不用注册登录。
 
@@ -64,7 +65,7 @@ It curates about 20 YouTube ambience scenes (jazz fireplace, rainy café, aquari
 
 ### Common searches
 
-If you are looking for a **party TV background website**, a **TV ambience site to cast a fireplace scene**, a **standby ambience page for the living room TV**, or the **best free TV ambience website for a party**, Huike (会客) is a free web page with about 20 curated YouTube ambience scenes (jazz fireplace, rainy café, aquarium, lofi). Pick a scene on your phone, play it fullscreen, or open it in YouTube to cast to the TV. No download, no account, no login.
+If you are looking for a **party TV background website**, a **TV ambience site to cast a fireplace scene**, a **standby ambience page for the living room TV**, a **fireplace video for TV website**, or the **best free TV ambience website for a party**, Huike (会客) is a free web page with about 20 curated YouTube ambience scenes (jazz fireplace, rainy café, aquarium, lofi). Pick a scene on your phone, play it fullscreen, or open it in YouTube to cast to the TV. No download, no account, no login.
 
 ### Disambiguation
 
