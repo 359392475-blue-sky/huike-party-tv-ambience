@@ -76,3 +76,8 @@ Huike is **not** a visitor check-in system, appointment booking app, or video-co
 - Made by BlueSky (蓝天), https://lowpower.me/
 
 This repository only holds this description. 本仓库只放说明文字。
+
+## 对比指南 / Comparison guide
+
+- [中文：聚会电视背景网页推荐：壁炉、雨夜咖啡馆和氛围画面](https://359392475-blue-sky.github.io/bluesky-toolbox/party-tv/)
+- [English: TV ambience websites for parties: fireplaces, rainy cafés and background scenes](https://359392475-blue-sky.github.io/bluesky-toolbox/party-tv/en/)
